@@ -1,5 +1,5 @@
 Welcome to the CSE327---Software-Engineering-Project wiki!
-Software Requirements Specification (SRS) for E-Commerce Website
+Software Requirements Specification (SRS) for our E-Commerce Website
 1. Introduction
 1.1 Purpose
 The purpose of this document is to define the functional and non-functional requirements for an e-commerce website. The website will provide an online platform for buying and selling products, offering users a seamless shopping experience.
@@ -25,15 +25,14 @@ Vendors: Sellers who list and manage products.
 Administrators: Manage the website, oversee transactions, and handle user disputes.
 Delivery Personnel: Handle order deliveries and updates.
 2.2 User Needs
-Customers: Easy navigation, secure payments, order tracking, and customer support.
+Customers: Easy navigation, secure payments, order tracking, and customer support, user friendly checkout option.
 Vendors: Product listing, inventory management, and analytics.
-Administrators: User management, fraud detection, and system monitoring.
-Delivery Personnel: Order assignment and delivery updates.
+Administrators: User management, product management and system monitoring.
 2.3 Operating Environment
 The system will be a web-based application accessible via modern browsers (Chrome, Firefox, Edge, Safari) and mobile devices.
 
 2.4 Constraints
-Must comply with industry security standards (PCI DSS for payments).
+Must comply with industry security standards.
 High availability with minimal downtime.
 Scalability to support a growing number of users.
 2.5 Assumptions
