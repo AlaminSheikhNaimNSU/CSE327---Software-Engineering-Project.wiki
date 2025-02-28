@@ -1,84 +1,140 @@
 Welcome to the CSE327---Software-Engineering-Project wiki!
-Software Requirements Specification (SRS) for our E-Commerce Website
+Software Requirements Specification (SRS)
+
+E-Commerce Website
+
 1. Introduction
+
 1.1 Purpose
-The purpose of this document is to define the functional and non-functional requirements for an e-commerce website. The website will provide an online platform for buying and selling products, offering users a seamless shopping experience.
 
-1.2 Intended Audience
-This document is intended for developers, testers, project managers, business stakeholders, and end-users who will interact with the e-commerce system.
+The purpose of this document is to outline the functional and non-functional requirements for an e-commerce website that allows users to browse, search, and purchase products securely.
 
-1.3 Intended Use
-Developers will use this document to build the system according to specifications.
-Testers will use it to create test cases for validation.
-Project managers will refer to it for scope management.
-Business stakeholders will use it to understand system capabilities.
-1.4 Product Scope
-The e-commerce website will enable users to browse products, add them to a cart, make purchases, and track orders. Vendors will be able to list and manage their products. The system will include payment processing, order tracking, and a customer support system.
+1.2 Scope
 
-1.5 Risk Definitions
-Potential risks include security vulnerabilities, payment gateway failures, server downtime, and fraudulent transactions. Mitigation strategies include SSL encryption, regular security updates, redundant servers, and fraud detection mechanisms.
+The e-commerce platform will provide a seamless shopping experience with a user-friendly interface, secure payment options, and order tracking functionalities. The system will support multiple categories of products and enable sellers to list their items.
 
-2. Overall Description
-2.1 User Classes and Characteristics
-Customers: End-users who browse and purchase products.
-Vendors: Sellers who list and manage products.
-Administrators: Manage the website, oversee transactions, and handle user disputes.
-Delivery Personnel: Handle order deliveries and updates.
-2.2 User Needs
-Customers: Easy navigation, secure payments, order tracking, and customer support, user friendly checkout option.
-Vendors: Product listing, inventory management, and analytics.
-Administrators: User management, product management and system monitoring.
-2.3 Operating Environment
-The system will be a web-based application accessible via modern browsers (Chrome, Firefox, Edge, Safari) and mobile devices.
+1.3 Definitions, Acronyms, and Abbreviations
 
-2.4 Constraints
-Must comply with industry security standards.
-High availability with minimal downtime.
-Scalability to support a growing number of users.
-2.5 Assumptions
+Admin: Website administrator who manages users, orders, and products.
+
+Seller: A user who lists products for sale.
+
+Buyer: A user who purchases products.
+
+SKU: Stock Keeping Unit.
+
+SSL: Secure Sockets Layer.
+
+2. Functional Requirements
+
+The system’s functional requirements are described in User Story format.
+
+2.1 User Registration and Authentication
+
+User Story: As a user, I want to create an account so that I can access the platform.
+
+Confirmation: Users should be able to register using an email and password or third-party authentication (Google, Facebook, etc.).
+
+2.2 Product Browsing and Search
+
+User Story: As a buyer, I want to search for products by category, name, and price range so that I can find the products I need.
+
+Confirmation: The system should display search results based on keywords, categories, and filters.
+
+2.3 Product Details
+
+User Story: As a buyer, I want to view product details so that I can make an informed purchase decision.
+
+Confirmation: Each product should display its name, description, price, images, reviews, and availability.
+
+2.4 Shopping Cart
+
+User Story: As a buyer, I want to add products to my cart so that I can purchase multiple items at once.
+
+Confirmation: Users should be able to add/remove items from their cart and view the total price before checkout.
+
+2.5 Secure Payment Processing
+
+User Story: As a buyer, I want to make payments securely so that my financial information is protected.
+
+Confirmation: The system should support multiple payment methods, including credit/debit cards, PayPal, and digital wallets.
+
+2.6 Order Management
+
+User Story: As a buyer, I want to track my orders so that I can know their status.
+
+Confirmation: Users should be able to view order status updates (e.g., Pending, Shipped, Delivered).
+
+2.7 Seller Dashboard
+
+User Story: As a seller, I want to list my products and track sales so that I can manage my store effectively.
+
+Confirmation: The system should allow sellers to add/edit products, view orders, and manage inventory.
+
+2.8 Customer Reviews and Ratings
+
+User Story: As a buyer, I want to leave reviews and ratings for products so that I can share my experience with others.
+
+Confirmation: Users should be able to rate products and leave text-based reviews.
+
+2.9 Admin Panel
+
+User Story: As an admin, I want to manage users, orders, and products so that the platform runs smoothly.
+
+Confirmation: Admins should be able to approve/disapprove sellers, monitor transactions, and handle customer complaints.
+
+3. Non-Functional Requirements
+
+3.1 Performance
+
+The system should handle at least 10,000 concurrent users.
+
+Page load time should be less than 2 seconds.
+
+3.2 Security
+
+The platform must use SSL encryption for secure data transmission.
+
+User passwords should be hashed and stored securely.
+
+Implement role-based access control (RBAC) for different user types.
+
+3.3 Quality
+
+The system should be responsive and accessible on both desktop and mobile devices.
+
+Regular automated testing should ensure minimal bugs.
+
+3.4 Availability
+
+The platform should have 99.9% uptime.
+
+Implement automatic failover mechanisms to ensure availability.
+
+3.5 Maintainability
+
+The system should be modular to allow for easy updates and feature additions.
+
+Use well-documented APIs for third-party integrations.
+
+4. Constraints
+
+The system should be developed within 6 months.
+
+The platform should support multiple languages and currencies.
+
+The database should store transactional data for at least 5 years.
+
+5. Assumptions and Dependencies
+
 Users will have a stable internet connection.
-Vendors will comply with platform policies.
-Payment gateways will be operational and reliable.
-3. Requirements
-3.1 Functional Requirements
-User Authentication
 
-Users can register and log in using email and password or social media accounts.
-Product Management
+Payment gateway providers will handle financial transactions securely.
 
-Vendors can list, edit, and remove products.
-Customers can browse, search, and filter products.
-Shopping Cart and Checkout
+Third-party services (e.g., shipping APIs) will be available and reliable.
 
-Users can add products to a cart and proceed to checkout.
-Payment options include credit/debit cards, digital wallets, and bank transfers.
-Order Management
+6. Appendix
 
-Users can view order history and track shipments.
-Vendors receive order notifications and manage fulfillment.
-Payment Processing
+API documentation will be provided separately.
 
-Secure payment integration with multiple gateways.
-Refund and dispute resolution mechanisms.
-Customer Support
-
-Live chat and ticketing system for issue resolution.
-FAQ and knowledge base section.
-3.2 Non-Functional Requirements
-Performance
-
-The website should load within 3 seconds under normal conditions.
-Security
-
-User data encryption using SSL/TLS.
-Secure storage of payment details.
-Scalability
-
-The system should support high traffic loads and concurrent users.
-Availability
-
-99.9% uptime to ensure a seamless shopping experience.
-Usability
-
-Intuitive UI/UX for easy navigation and interaction.
-This SRS serves as a guide for the development and implementation of the e-commerce website, ensuring that all stakeholders have a clear understanding of the project's requirements and goals.
+UI/UX design guidelines will be maintained in a separate document.
