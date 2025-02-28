@@ -41,3 +41,18 @@ Search results display product images, names, prices, and availability.
 Clicking on a search result takes users to the product details page.
 The system handles misspellings and provides relevant suggestions.
 Users see a "No Results Found" message with alternative suggestions if no products match the query.
+
+**Title: Update Shopping Cart**
+As a customer,
+I want to update my shopping cart by modifying item quantities or removing items,
+So that I can adjust my order before proceeding to checkout.
+
+Acceptance Criteria:
+Users can increase or decrease the quantity of items in their cart.
+Users can remove individual items from the cart.
+The cart updates in real time, reflecting changes without page reload.
+The total price updates dynamically based on quantity changes.
+Users receive a confirmation prompt before removing an item.
+If an item becomes out of stock, users receive a notification.
+Users can see product thumbnails, names, and prices for easy reference.
+Cart updates are saved, so users can return later and find their selections intact.
