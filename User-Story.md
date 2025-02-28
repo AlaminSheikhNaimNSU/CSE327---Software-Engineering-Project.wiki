@@ -27,3 +27,17 @@ Users can log in using third-party authentication (Google, Facebook, etc.).
 Users remain logged in unless they choose to log out.
 Users see a "Remember Me" option to stay logged in on their device.
 The system locks the account temporarily after multiple failed login attempts for security.
+
+**Title: Product Search Functionality**
+As a customer,
+I want to search for products using keywords,
+So that I can quickly find the items I am looking for without browsing through multiple categories.
+
+Acceptance Criteria:
+Users can enter keywords in the search bar to find products.
+The search function provides real-time suggestions as users type.
+Users can filter search results by category, price, brand, and rating.
+Search results display product images, names, prices, and availability.
+Clicking on a search result takes users to the product details page.
+The system handles misspellings and provides relevant suggestions.
+Users see a "No Results Found" message with alternative suggestions if no products match the query.
