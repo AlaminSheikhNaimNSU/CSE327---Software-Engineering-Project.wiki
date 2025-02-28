@@ -89,3 +89,41 @@ Additional Notes:
 Guest users should have an option to proceed without creating an account.
 The system should notify users of any errors (e.g., invalid payment details, out-of-stock items).
 Users should have an option to apply discount codes or coupons before payment.
+
+**Title: Order Confirmation**
+
+As a user who has completed a purchase,
+I want to receive an order confirmation with all necessary details,
+So that I can verify my order and track its status.
+
+Acceptance Criteria:
+Order Confirmation Page:
+
+After successful payment, users are redirected to an order confirmation page.
+The page displays the order number, item details, total cost, shipping address, and estimated delivery date.
+Order Confirmation Email:
+
+Users receive an email with a summary of their order, including:
+Order number
+Items purchased (name, quantity, price)
+Total amount (including taxes and shipping fees)
+Billing and shipping details
+Payment method used
+Estimated delivery date
+Customer support contact details
+Order Tracking Information:
+
+If applicable, a tracking number is provided in the confirmation email.
+A link to track the shipment is included.
+Account Order History (For Registered Users):
+
+Users can view their order details in their account dashboard.
+The order status (e.g., "Processing," "Shipped," "Delivered") is displayed.
+Support & Modifications:
+
+Users can contact customer support for any issues.
+If the order is still processing, users may have an option to modify or cancel the order.
+Additional Notes:
+Guest users should also receive a confirmation email with an option to create an account for tracking.
+The email should be mobile-friendly and include a thank-you message.
+The confirmation page should have a "Continue Shopping" button.
