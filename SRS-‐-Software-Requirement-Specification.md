@@ -139,6 +139,22 @@ The page displays the order number, item details, total cost, shipping address, 
 
 Users receive an email with a summary of their order, tracking number, and support details.
 
+2.13 Display High-Quality Product Images
+
+User Story: As a user browsing an e-commerce website, I want to view high-definition images of products so that I can see clear details and make an informed purchase decision.
+
+Confirmation:
+
+Each product page features high-resolution images (e.g., 1080p or higher).
+
+Users can zoom in on images without losing clarity.
+
+Products have multiple images showing various angles.
+
+Some products offer a 360° rotating view and short HD videos.
+
+Images load quickly and maintain quality across devices.
+
 
 
 3. Non-Functional Requirements
