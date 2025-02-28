@@ -83,6 +83,64 @@ User Story: As an admin, I want to manage users, orders, and products so that th
 
 Confirmation: Admins should be able to approve/disapprove sellers, monitor transactions, and handle customer complaints.
 
+2.10 Secure and Convenient Login
+
+User Story: As a registered user, I want to log in to my account securely and easily, so that I can access my saved preferences, order history, and personalized recommendations.
+
+Confirmation:
+
+Users can log in using their registered email and password.
+
+Users receive an error message if they enter incorrect credentials.
+
+Users can reset their password via a "Forgot Password?" link.
+
+Users can log in using third-party authentication (Google, Facebook, etc.).
+
+Users remain logged in unless they choose to log out.
+
+Users see a "Remember Me" option to stay logged in on their device.
+
+The system locks the account temporarily after multiple failed login attempts for security.
+
+2.11 Proceed to Checkout
+
+User Story: As a registered or guest user, I want to review my cart and complete my purchase by providing shipping and payment details, so that I can successfully place an order on the e-commerce website.
+
+Confirmation:
+
+Users must provide shipping details (address, contact information).
+
+Users must choose a shipping method with estimated delivery time and cost.
+
+Users must select a payment method (credit/debit card, PayPal, etc.).
+
+Users can review order details before finalizing the purchase.
+
+A breakdown of costs, including taxes and shipping fees, is displayed.
+
+Users enter payment details securely.
+
+System validates the payment and confirms the transaction.
+
+Users receive a confirmation message with order details.
+
+An order confirmation email is sent to the user.
+
+2.12 Order Confirmation
+
+User Story: As a user who has completed a purchase, I want to receive an order confirmation with all necessary details, so that I can verify my order and track its status.
+
+Confirmation:
+
+Users are redirected to an order confirmation page after successful payment.
+
+The page displays the order number, item details, total cost, shipping address, and estimated delivery date.
+
+Users receive an email with a summary of their order, tracking number, and support details.
+
+
+
 3. Non-Functional Requirements
 
 3.1 Performance
