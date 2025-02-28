@@ -56,3 +56,36 @@ Users receive a confirmation prompt before removing an item.
 If an item becomes out of stock, users receive a notification.
 Users can see product thumbnails, names, and prices for easy reference.
 Cart updates are saved, so users can return later and find their selections intact.
+
+**Title: Proceed to Checkout**
+
+As a registered or guest user,
+I want to review my cart and complete my purchase by providing shipping and payment details,
+So that I can successfully place an order on the e-commerce website.
+
+Acceptance Criteria:
+Cart Review:
+
+Users can view all items in their cart, including quantity, price, and total cost.
+Users can update the quantity or remove items before proceeding.
+Checkout Process:
+
+Users must provide shipping details (address, contact information).
+Users must choose a shipping method with estimated delivery time and cost.
+Users must select a payment method (credit/debit card, PayPal, etc.).
+Order Summary:
+
+Users can review order details before finalizing the purchase.
+A breakdown of costs, including taxes and shipping fees, is displayed.
+Payment Processing:
+
+Users enter payment details securely.
+System validates the payment and confirms the transaction.
+Order Confirmation:
+
+Users receive a confirmation message with order details.
+An order confirmation email is sent to the user.
+Additional Notes:
+Guest users should have an option to proceed without creating an account.
+The system should notify users of any errors (e.g., invalid payment details, out-of-stock items).
+Users should have an option to apply discount codes or coupons before payment.
