@@ -53,4 +53,3 @@ git clone <repository-url>
 project_327
 mysql -u root -p project_327 < project_327.sql
 
-Let me know if you'd like me to generate a version that includes badges (build, license, version) or auto-link sections for a Table of Contents.
